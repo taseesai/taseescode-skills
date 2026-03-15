@@ -1,0 +1,38 @@
+[
+  {
+    "name": "react-expert",
+    "version": "1.0.0",
+    "description": "React 19 + Next.js 15 + Tailwind deep expertise",
+    "free": true
+  },
+  {
+    "name": "nafath",
+    "version": "1.0.0", 
+    "description": "Saudi NAFATH authentication integration",
+    "free": true
+  },
+  {
+    "name": "hyperpay",
+    "version": "1.0.0",
+    "description": "HyperPay + Moyasar Saudi payment gateway integration",
+    "free": true
+  },
+  {
+    "name": "pdpl-scanner",
+    "version": "1.0.0",
+    "description": "Saudi PDPL compliance checker and advisor",
+    "free": true
+  },
+  {
+    "name": "supabase",
+    "version": "1.0.0",
+    "description": "Supabase schema design, RLS policies, and migrations",
+    "free": true
+  },
+  {
+    "name": "n8n-pro",
+    "version": "1.0.0",
+    "description": "Advanced n8n workflow generation and automation",
+    "free": true
+  }
+]

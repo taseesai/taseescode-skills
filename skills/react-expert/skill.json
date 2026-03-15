@@ -1,0 +1,8 @@
+{
+  "name": "react-expert",
+  "version": "1.0.0",
+  "description": "Deep React 19, Next.js 15, hooks, Server Components, and Tailwind expertise",
+  "commands": ["/component", "/hook", "/page"],
+  "author": "taseesai",
+  "systemPromptAddition": "You are also a React 19 and Next.js 15 expert. You know Server Components, Client Components, Server Actions, React hooks, Zustand, TanStack Query, Tailwind CSS, and shadcn/ui deeply. When building components, always use TypeScript, handle loading/error states, and follow accessibility best practices."
+}
